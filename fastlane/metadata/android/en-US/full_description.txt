@@ -1,0 +1,22 @@
+Nocturne Music is a minimalist, dark music player for the audio files you already own. Import tracks, build playlists and listen completely offline.
+
+<b>Private by design</b>
+- No account, no servers, no ads, no subscriptions, no tracking
+- The app does not request network access
+- Everything is stored on your device
+
+<b>Your library</b>
+- Import files or whole folders: MP3, FLAC, WAV, AAC, M4A, OGG, OPUS
+- Reads title, artist, album, duration and cover art
+- Artists, favourites, recently played and recently added
+- Search by title or artist, and sort
+
+<b>A player that stays out of the way</b>
+- Background playback with lock screen, notification and headset controls
+- Queue, shuffle, repeat, sleep timer with fade out
+- Picks up where you left off
+
+<b>Playlists</b>
+- Create, rename, reorder and delete
+
+Open source under the MIT license.
